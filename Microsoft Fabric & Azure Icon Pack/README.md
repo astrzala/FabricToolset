@@ -49,15 +49,19 @@ If the libraries do not load automatically
 
 ## 📦 What's Included
 
-| Library | Icons |
-|--------|------|
-| Fabric Core + Microsoft Tools | 28 |
-| Fabric Artifacts | 105 |
-| Fabric Datasources | 88 |
-| Fabric Black | 45 |
-| Azure DevOps | 7 |
-| Azure Core | 73 |
-| Azure AI | 6 |
+| Library | Draw.io library | SVG files |
+|--------|------|------|
+| Fabric Core + Microsoft Tools | 28 | 27 |
+| Fabric Artifacts | 105 | 105 |
+| Fabric Datasources | 88 | 90 |
+| Fabric Black | 45 | 45 |
+| Azure DevOps | 7 | 7 |
+| Azure Core | 73 | 84 |
+| Azure AI | 6 | 6 |
+| Pipeline Activity | – | 32 |
+| **Total** | **352** | **396** |
+
+Some SVG files are not in a Draw.io library yet. Pipeline Activity icons are available as SVG only.
 
 ## 🧩 Loaded Template
 
